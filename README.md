@@ -5,9 +5,7 @@
 <img src="client/src/assets/mpesa.png" alt="M-Pesa" height="90" />
 
 # KopoKopo & M-Pesa Payments: End-to-End Integration
-
-
-Kopokopo
+ New 
 
 A full-stack reference integration for collecting **M-Pesa STK Push** payments through both **Safaricom Daraja** and **KopoKopo**, with webhook processing, MongoDB persistence, and real-time UI updates over Socket.IO.
 
